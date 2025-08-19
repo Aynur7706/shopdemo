@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce Demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="img-logo">
+      <img src="img/logo.png" alt="logo">
+    </div>
+    <div class="logo">ShopDemo</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Səhifə</a></li>
+      <li><a href="products.html">Məhsullar</a></li>
+      <li><a href="about.html">Haqqında</a></li>
+      <li><a href="contact.html">Əlaqə</a></li>
+    </ul>
+
+    <div class="cart" onclick="window.location.href='cart.html'">
+      <span id="cart-count">0</span> 🛒
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Xoş gəldiniz</h1>
+    <p>Ən yaxşı məhsullar burada</p>
+  </header>
+
+  <!-- Product Slider -->
+  <section class="slider">
+    <button class="prev">◀</button>
+    <div class="slider-container">
+      <div class="card" data-name="Məhsul 1" data-price="20">
+        <img src="img/mehsul1.png" alt="Məhsul 1">
+        <h3>Məhsul 1</h3>
+        <p>20 AZN</p>
+        <button class="add-to-cart">Səbətə əlavə et</button>
+      </div>
+
+      <div class="card" data-name="Məhsul 2" data-price="35">
+        <img src="img/mehsul2.png" alt="Məhsul 2">
+        <h3>Məhsul 2</h3>
+        <p>35 AZN</p>
+        <button class="add-to-cart">Səbətə əlavə et</button>
+      </div>
+
+      <div class="card" data-name="Məhsul 3" data-price="50">
+        <img src="img/mehsul3.png" alt="Məhsul 3">
+        <h3>Məhsul 3</h3>
+        <p>50 AZN</p>
+        <button class="add-to-cart">Səbətə əlavə et</button>
+      </div>
+
+      <div class="card" data-name="Məhsul 4" data-price="15">
+        <img src="img/mehsul4.png" alt="Məhsul 4">
+        <h3>Məhsul 4</h3>
+        <p>15 AZN</p>
+        <button class="add-to-cart">Səbətə əlavə et</button>
+      </div>
+
+      <div class="card" data-name="Məhsul 5" data-price="40">
+        <img src="img/mehsul5.png" alt="Məhsul 5">
+        <h3>Məhsul 5</h3>
+        <p>40 AZN</p>
+        <button class="add-to-cart">Səbətə əlavə et</button>
+      </div>
+    </div>
+    <button class="next">▶</button>
+  </section>
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2023 ShopDemo. Bütün hüquqlar qorunur.</p>
+    <ul class="social-links">
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">Twitter</a></li>
+    </ul>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

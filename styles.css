@@ -1,0 +1,171 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #222;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #eb87b9;
+}
+
+.img-logo img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.header {
+  position: relative;
+  background: url(img/backgraund.png) no-repeat center center/cover;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  ;
+  height: 15vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.cart {
+  position: relative;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#cart-count {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: pink;
+  color: white;
+  font-size: 14px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+
+
+.social-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.social-links li a:hover {
+  color: #ed96d0;
+}
+
+.slider {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.slider img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.slider-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  width: 80%;
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.slider-container::-webkit-scrollbar {
+  display: none;
+}
+
+.card img {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+
+.card {
+  flex: 0 0 auto;
+  margin: 0 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 15px;
+  min-width: 250px;
+  max-width: 250px;
+  margin: 0 10px;
+  padding: 15px;
+  background: white;
+  flex-shrink: 0;
+}
+
+.prev,
+.next {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 15px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.prev {
+  left: -50px;
+}
+
+.next {
+  right: -50px;
+}
+
+button {
+  background: #edc5d9;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+}
+
+
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
